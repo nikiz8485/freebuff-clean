@@ -47,6 +47,14 @@ See `test/strip.test.mjs`.
 - Text output of non-interactive runs loses all colors and cursor codes (intended).
 - Windows support is basic; Linux and macOS are the main targets.
 
+## Test
+
+```bash
+npm test
+```
+
+Tested on Linux with Node 22 using a fake `freebuff` binary.
+
 ## Related projects
 
 | Repository | Topic |
