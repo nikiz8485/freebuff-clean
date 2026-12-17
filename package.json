@@ -1,0 +1,36 @@
+{
+  "name": "freebuff-clean",
+  "version": "0.1.0",
+  "description": "Wrapper for the Freebuff CLI: keeps terminal color queries in non-interactive runs (freebuff --version, --help) from leaking into your shell prompt (issue #1743).",
+  "type": "module",
+  "bin": {
+    "freebuff-clean": "src/cli.mjs"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/strip.test.mjs"
+  },
+  "keywords": [
+    "freebuff",
+    "cli",
+    "terminal",
+    "osc",
+    "wrapper"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nikiz8485/freebuff-clean.git"
+  },
+  "homepage": "https://github.com/nikiz8485/freebuff-clean#readme",
+  "bugs": {
+    "url": "https://github.com/nikiz8485/freebuff-clean/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
